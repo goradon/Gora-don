@@ -1,1 +1,1 @@
-gora.py
+web: python gora.py
